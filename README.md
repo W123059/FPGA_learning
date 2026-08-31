@@ -1,0 +1,2 @@
+# FPGA_learning
+本仓库用来存放一些学习FPGA过程中认为自己写得好的Verilog代码
